@@ -1,4 +1,6 @@
-# Lily Pad Apps website
+# Lily Pad Apps website (old address)
+
+The home page now lives at https://lilypadapps.github.io/ (repo `lilypadapps/lilypadapps.github.io`); this site's home page sends visitors there. The privacy and support pages below stay here until every app's store listing points at the new address. Change pages in the new repo, and copy privacy or support changes here too while these URLs are still in use.
 
 Public pages for all the Lily Pad apps:
 
