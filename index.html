@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lily Pad Math</title>
-<meta name="description" content="Talking math games for kids: Lily Pad Math for ages 3 to 7, and Big Pond for 2nd and 3rd grade. On the App Store for iPhone and iPad, in English and Spanish.">
+<title>Lily Pad Apps</title>
+<meta name="description" content="Talking learning games for kids ages 3 to 11 with Pip the frog: math, reading and engineering. On the App Store for iPhone and iPad. No ads, no accounts, no tracking.">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="apple-touch-icon.png">
 <style>
@@ -39,6 +39,20 @@ h1{font:800 clamp(2.2rem,8vw,3.6rem)/1 var(--head);margin:0;letter-spacing:-.5px
 footer{margin:36px auto 0;text-align:center;color:var(--muted)}
 footer a{color:var(--accent);font-weight:700}
 footer .links{display:flex;gap:6px 20px;justify-content:center;flex-wrap:wrap;margin-bottom:6px}
+.apps{margin:40px 0 0}
+.apps>h2{font:800 clamp(1.6rem,5vw,2.2rem)/1.1 var(--head);margin:0 0 14px;text-align:center}
+.grid{list-style:none;padding:0;margin:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.app{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.app-top{display:flex;gap:14px;align-items:center}
+.app-top img{width:72px;height:72px;border-radius:17px;flex:none;border:1px solid var(--line)}
+.app h3{font:800 1.3rem/1.15 var(--head);margin:0;text-wrap:balance}
+.age{display:inline-block;margin-top:4px;padding:2px 10px;border-radius:999px;background:var(--tint);color:var(--ink);font-size:.85rem;font-weight:700}
+.app p{margin:0;text-wrap:pretty}
+.app .lang{color:var(--muted);font-size:.9rem}
+.app .store{margin:6px 0 0;align-self:flex-start;font-size:1.05rem;padding:9px 20px}
+.soon{display:inline-block;margin:6px 0 0;align-self:flex-start;padding:9px 20px;border-radius:999px;border:2px dashed var(--accent);color:var(--accent);font:800 1.05rem/1.2 var(--head)}
+.app .small{font-size:.9rem;color:var(--muted);margin-top:auto;padding-top:6px}
+.app .small a{color:var(--accent);font-weight:700}
 </style>
 </head>
 <body>
@@ -49,26 +63,76 @@ footer .links{display:flex;gap:6px 20px;justify-content:center;flex-wrap:wrap;ma
   </figure>
 
   <section class="intro">
-    <h1>Lily Pad Math</h1>
-    <a class="store" href="https://apps.apple.com/us/app/id6822830579">Download on the App Store</a>
-    <p class="lead">A talking math game for kids ages 3 to 7. Pip the frog reads every question aloud, and the game adjusts as your child plays, following kindergarten and 1st grade math.</p>
-    <p class="devices">For iPhone and iPad · English and Spanish</p>
+    <h1>Lily Pad Apps</h1>
+    <p class="lead">Talking learning games for kids ages 3 to 11. Pip the frog reads every question aloud, and each game adjusts as your child plays: math, reading and engineering, from pre-K to 5th grade.</p>
+    <p class="devices">For iPhone and iPad</p>
   </section>
 
   <ul class="points">
-    <li><strong>No reading needed</strong><span>Every question is spoken, so pre-readers can play on their own.</span></li>
+    <li><strong>No reading needed</strong><span>Pip reads the questions aloud, so even pre-readers can play on their own.</span></li>
     <li><strong>Grows with your child</strong><span>A little harder when they're cruising, a little easier when they need it.</span></li>
     <li><strong>Private by design</strong><span>No ads, no accounts, no tracking. Progress stays on the device.</span></li>
   </ul>
 
-  <section class="more" id="big-pond">
-    <h2>Lily Pad Math: Big Pond</h2>
-    <p>The next step for 2nd and 3rd graders: place value to 1,000, regrouping, times tables, division and fractions, with Pip and the same bonus teams, a year older. Read aloud and in Spanish too.</p>
-    <a class="store" href="https://apps.apple.com/us/app/id6823303558">Get Big Pond on the App Store</a>
+  <section class="apps" id="math">
+    <h2>Math</h2>
+    <ul class="grid">
+      <li class="app" id="lily-pad-math">
+        <div class="app-top"><img src="icons/lily-pad-math.png" alt="" width="72" height="72"><div><h3>Lily Pad Math</h3><span class="age">Ages 3 to 7</span></div></div>
+        <p>Counting, shapes, adding and taking away for pre-K, kindergarten and 1st grade. Pip cheers each right answer and shows how when your child gets stuck.</p>
+        <p class="lang">English and Spanish</p>
+        <a class="store" href="https://apps.apple.com/us/app/id6822830579">Download on the App Store</a>
+        <p class="small"><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+      </li>
+      <li class="app" id="big-pond">
+        <div class="app-top"><img src="icons/big-pond.png" alt="" width="72" height="72"><div><h3>Lily Pad Math: Big Pond</h3><span class="age">2nd and 3rd grade</span></div></div>
+        <p>Place value to 1,000, regrouping, times tables, division, fractions and word problems, with Pip and the same bonus teams, a year older.</p>
+        <p class="lang">English and Spanish</p>
+        <a class="store" href="https://apps.apple.com/us/app/id6823303558">Download on the App Store</a>
+        <p class="small"><a href="big-pond/support.html">Support</a> · <a href="big-pond/privacy.html">Privacy policy</a></p>
+      </li>
+      <li class="app" id="big-lake">
+        <div class="app-top"><img src="icons/big-lake.png" alt="" width="72" height="72"><div><h3>Lily Pad Math: Big Lake</h3><span class="age">3rd to 5th grade</span></div></div>
+        <p>Long division, fractions and decimals, angles, area and volume. Pip and the teams have reached Big Lake, where the math gets bigger too.</p>
+        <span class="soon">Coming soon</span>
+        <p class="small"><a href="big-lake/support.html">Support</a> · <a href="big-lake/privacy.html">Privacy policy</a></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="apps" id="reading">
+    <h2>Reading</h2>
+    <ul class="grid">
+      <li class="app" id="early-reading">
+        <div class="app-top"><img src="icons/early-reading.png" alt="" width="72" height="72"><div><h3>Lily Pad Reading &amp; Phonics</h3><span class="age">Ages 3 to 6</span></div></div>
+        <p>From letter sounds to reading real sentences: rhymes for 3-year-olds, then phonics and stories for kindergarten and 1st grade. Pip reads the questions; your child does the reading.</p>
+        <a class="store" href="https://apps.apple.com/us/app/id6834066943">Download on the App Store</a>
+        <p class="small"><a href="early-reading/support.html">Support</a> · <a href="early-reading/privacy.html">Privacy policy</a></p>
+      </li>
+      <li class="app" id="big-pond-reading">
+        <div class="app-top"><img src="icons/big-pond-reading.png" alt="" width="72" height="72"><div><h3>Lily Pad Reading: Big Pond</h3><span class="age">2nd and 3rd grade</span></div></div>
+        <p>120 stories, fables and fact passages your child reads on their own, with questions that grow with them. Any word can be tapped to hear it.</p>
+        <a class="store" href="https://apps.apple.com/us/app/id6834089175">Download on the App Store</a>
+        <p class="small"><a href="big-pond-reading/support.html">Support</a> · <a href="big-pond-reading/privacy.html">Privacy policy</a></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="apps" id="engineering">
+    <h2>Engineering</h2>
+    <ul class="grid">
+      <li class="app" id="engineers">
+        <div class="app-top"><img src="icons/engineers.png" alt="" width="72" height="72"><div><h3>Lily Pad Engineers</h3><span class="age">Ages 5 to 8</span></div></div>
+        <p>Pop Pip out of a box with button logic, power up gadgets, code Pip across the pond and build bridges. Hands-on STEM puzzles, read aloud.</p>
+        <a class="store" href="https://apps.apple.com/us/app/id6838909358">Download on the App Store</a>
+        <p class="small"><a href="engineers/support.html">Support</a> · <a href="engineers/privacy.html">Privacy policy</a></p>
+      </li>
+    </ul>
   </section>
 
   <footer>
-    <div class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="mailto:lilypadmathapp@gmail.com">lilypadmathapp@gmail.com</a></div>
+    <div class="links"><a href="mailto:lilypadmathapp@gmail.com">lilypadmathapp@gmail.com</a></div>
+    <p>Questions about any of the apps? Write to us any time.</p>
   </footer>
 </main>
 <script>

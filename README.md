@@ -1,8 +1,8 @@
-# Lily Pad Math website
+# Lily Pad Apps website
 
-Public pages for the Lily Pad Math app:
+Public pages for all the Lily Pad apps:
 
-- **Home:** https://lilypadmathapp.github.io/lily-pad-math-site/ (App Store landing page)
+- **Home:** https://lilypadmathapp.github.io/lily-pad-math-site/ (every app, with App Store links; app icons in `icons/`)
 - **Privacy policy:** https://lilypadmathapp.github.io/lily-pad-math-site/privacy.html
 - **Support:** https://lilypadmathapp.github.io/lily-pad-math-site/support.html
 
@@ -14,3 +14,5 @@ The privacy and support URLs are listed in App Store Connect, so keep these path
 
 The web version of the game has been retired. `sw.js` is a cleanup worker that removes the offline copy
 from devices that installed it; leave it in place.
+
+Every privacy page here has an "All Lily Pad apps" link back to the home page, top and bottom. That link is only in these site copies: the copies inside the apps leave it out, because children must not reach outside links from the apps.
